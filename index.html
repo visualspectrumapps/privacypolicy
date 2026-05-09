@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index,follow">
+  <title>Privacy Policy — SipCheck</title>
+  <meta name="description" content="Privacy Policy for SipCheck, a local-first Android water intake tracker.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7fbff;
+      --fg: #102033;
+      --muted: #526274;
+      --card: #ffffff;
+      --border: #d8e3ee;
+      --accent: #1565c0;
+      --accent-weak: #e7f1ff;
+      --shadow: rgba(16, 32, 51, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d141c;
+        --fg: #eef6ff;
+        --muted: #aebccc;
+        --card: #141e29;
+        --border: #293848;
+        --accent: #8ec5ff;
+        --accent-weak: #13283f;
+        --shadow: rgba(0, 0, 0, 0.32);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top left, var(--accent-weak), transparent 36rem), var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.62;
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 48px 0 64px;
+    }
+    header {
+      margin-bottom: 24px;
+      padding: 32px;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--card);
+      box-shadow: 0 18px 48px var(--shadow);
+    }
+    h1, h2, h3 { line-height: 1.18; }
+    h1 { margin: 0 0 8px; font-size: clamp(2rem, 7vw, 3.5rem); letter-spacing: -0.04em; }
+    h2 { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--border); }
+    h3 { margin-top: 24px; }
+    p, li { font-size: 1rem; }
+    a { color: var(--accent); }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 70ch; }
+    .updated { color: var(--muted); margin: 0; }
+    .summary {
+      display: grid;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      margin: 24px 0;
+    }
+    .summary-card {
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: var(--card);
+    }
+    .summary-card strong { display: block; margin-bottom: 6px; }
+    .notice {
+      padding: 16px 18px;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      background: var(--accent-weak);
+    }
+    code {
+      padding: 0.12rem 0.35rem;
+      border-radius: 6px;
+      background: var(--accent-weak);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+    }
+    footer {
+      margin-top: 44px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="updated">Effective date: May 9, 2026</p>
+      <h1>Privacy Policy for SipCheck</h1>
+      <p class="lead">
+        SipCheck is a local-first Android water intake tracker. This policy explains what data
+        the app stores, how it is used, and what is shared. In short: SipCheck does not send
+        your hydration data to the developer, does not use analytics, and does not include ads.
+      </p>
+    </header>
+
+    <section class="summary" aria-label="Privacy summary">
+      <div class="summary-card">
+        <strong>No developer collection</strong>
+        <span>SipCheck does not transmit your hydration entries, settings, or identifiers to us.</span>
+      </div>
+      <div class="summary-card">
+        <strong>No internet permission</strong>
+        <span>The Android app does not request the <code>INTERNET</code> permission.</span>
+      </div>
+      <div class="summary-card">
+        <strong>Local reminders only</strong>
+        <span>Notification permission is used only for optional drink reminders on your device.</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>1. App and developer</h2>
+      <p>
+        This Privacy Policy applies to the Android app <strong>SipCheck</strong>
+        (<code>com.visualspectrum.sipcheck</code>), published by the developer identified on the
+        app's Google Play Store listing.
+      </p>
+      <p>
+        For privacy questions or requests, contact the developer using the contact email shown on
+        SipCheck's Google Play Store listing.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data SipCheck stores on your device</h2>
+      <p>SipCheck stores the following information locally on your Android device:</p>
+      <ul>
+        <li><strong>Hydration entries:</strong> timestamps and water volume amounts that you log.</li>
+        <li><strong>Settings:</strong> default glass volume, whether drink reminders are enabled, and reminder interval.</li>
+        <li><strong>Notification state:</strong> local reminder scheduling needed to show optional drink reminders.</li>
+      </ul>
+      <p>
+        This data is used only to provide app features: showing today's total, displaying history,
+        deleting or undoing entries, scheduling local reminders, and exporting your data when you ask.
+      </p>
+    </section>
+
+    <section>
+      <h2>3. Data collection and sharing</h2>
+      <p>
+        SipCheck does <strong>not</strong> collect, transmit, sell, or share your personal or health-related
+        data with the developer or third parties. The app does not include advertising SDKs, analytics
+        SDKs, crash-reporting SDKs, cloud sync, accounts, or social features.
+      </p>
+      <p>
+        Because SipCheck does not request Android internet access, the app itself has no network
+        capability for uploading your app data.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Permissions</h2>
+      <h3>Notifications</h3>
+      <p>
+        SipCheck requests <code>android.permission.POST_NOTIFICATIONS</code> on Android 13 and newer only
+        if you choose to enable drink reminders. This permission lets the app show local reminder
+        notifications. You can deny or revoke this permission in Android system settings; the rest of
+        the app will continue to work.
+      </p>
+      <h3>No other sensitive permissions</h3>
+      <p>
+        SipCheck does not request location, contacts, camera, microphone, SMS, call log, calendar,
+        files/media library, Bluetooth, advertising ID, or internet permissions.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. JSON export</h2>
+      <p>
+        SipCheck includes a user-initiated JSON export feature. When you tap export, Android's document
+        picker lets you choose where to save the file. The app writes the export only to the destination
+        you choose. If you choose a cloud-backed folder or another third-party app as the destination,
+        that destination is governed by its own privacy policy and account settings.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Backups and retention</h2>
+      <p>
+        SipCheck disables Android Auto Backup for app data and includes backup rules that exclude the
+        local database and settings. Your entries remain on your device until you delete them, clear app
+        storage, or uninstall the app. Uninstalling SipCheck normally removes its local app data from the
+        device, subject to Android system behavior and any backups you independently create outside the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Security</h2>
+      <p>
+        SipCheck relies on Android's per-app sandbox to protect local app data from other apps. The app
+        does not transmit data over a network. If you export your data, you are responsible for storing,
+        sharing, or deleting the exported file from the destination you selected.
+      </p>
+    </section>
+
+    <section>
+      <h2>8. Health and medical disclaimer</h2>
+      <p>
+        SipCheck is a wellness and hydration tracking tool. It is not a medical device and does not
+        diagnose, treat, cure, or prevent any disease or medical condition. Consult a qualified healthcare
+        professional for medical advice.
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Children's privacy</h2>
+      <p>
+        SipCheck is not directed to children and does not knowingly collect personal information from
+        children. Because the app does not collect data from users, the developer does not knowingly
+        receive children's personal information through SipCheck.
+      </p>
+    </section>
+
+    <section>
+      <h2>10. Changes to this policy</h2>
+      <p>
+        This policy may be updated when SipCheck's features or data practices change. The effective date
+        at the top of this page will be updated when changes are made. Your continued use of the app after
+        an update means the updated policy applies to your use of the app.
+      </p>
+    </section>
+
+    <section>
+      <h2>11. Contact</h2>
+      <p>
+        For privacy questions, use the developer contact email listed on SipCheck's Google Play Store
+        listing.
+      </p>
+    </section>
+
+    <footer>
+      <p>© 2026 SipCheck. This page is intended to be hosted as a public privacy policy.</p>
+    </footer>
+  </main>
+</body>
+</html>
